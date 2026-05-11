@@ -1,0 +1,5 @@
+target/
+deployments/
+lib/
+*.war
+*.class
